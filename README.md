@@ -6,6 +6,16 @@ It allows users to solve programming problems, attempt MCQs, and get real-time r
 
 ---
 
+## ✨ Features
+- 👤 User Authentication & Profiles
+- 💻 Online Code Editor
+- 📊 Real-time Code Execution
+- 📝 MCQ Practice System
+- 📂 Submission History
+- 🛠 Admin Panel for managing questions
+
+---
+
 ## 🛠 Tech Stack
 
 ### Frontend:
@@ -18,16 +28,6 @@ It allows users to solve programming problems, attempt MCQs, and get real-time r
 
 ### Database:
 - MySQL
-
----
-
-## ✨ Features
-- 👤 User Authentication & Profiles
-- 💻 Online Code Editor
-- 📊 Real-time Code Execution
-- 📝 MCQ Practice System
-- 📂 Submission History
-- 🛠 Admin Panel for managing questions
 
 ---
 
